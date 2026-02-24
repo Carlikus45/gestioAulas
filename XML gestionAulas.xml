@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gestion>
+    <usuarios>
+        <alumno id="A101">
+            <nombre>Juan Pérez</nombre>
+            <email>juan.perez@edu.es</email>
+            <curso>1º DAW</curso>
+        </alumno>
+        <profesor id="P202">
+            <nombre>Ana García</nombre>
+            <email>a.garcia@edu.es</email>
+            <departamento>Informática</departamento>
+        </profesor>
+    </usuarios>
+
+    <aulas>
+        <aula nombre="Laboratorio 1">
+            <puesto numero="1" estado="ocupado">
+                <reserva>
+                    <usuario_id>A101</usuario_id>
+                    <franja_horaria>08:00 - 10:00</franja_horaria>
+                    <fecha>2024-03-20</fecha>
+                </reserva>
+            </puesto>
+            <puesto numero="2" estado="libre" />
+        </aula>
+    </aulas>
+
+    <material>
+        <portatil id="PORT-01">
+            <modelo>HP ProBook</modelo>
+        </portatil>
+        <tablet id="TAB-01">
+            <modelo>Samsung Galaxy Tab</modelo>
+        </tablet>
+    </material>
+
+    <prestamos>
+        <prestamo id="1">
+            <usuario_id>A101</usuario_id>
+            <equipo_id>PORT-01</equipo_id>
+            <fecha_inicio>2024-03-15</fecha_inicio>
+            <fecha_vencimiento>2024-03-18</fecha_vencimiento>
+            <estado_retraso>true</estado_retraso> </prestamo>
+    </prestamos>
+</gestion>
